@@ -1,0 +1,33 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 24px;
+  background: linear-gradient(90deg,#4b6cb7,#182848);
+  color: white;
+}
+
+.brand { font-size:20px; font-weight:700; }
+.nav { display:flex; gap:12px; }
+.nav-link { color: rgba(255,255,255,0.9); text-decoration:none; padding:6px 8px; border-radius:6px; }
+.nav-link.active { background: rgba(255,255,255,0.08); }
+
+.main-content {
+  flex:1;
+  padding: 28px;
+  background: #f4f7fb;
+}
+
+.footer {
+  padding:12px;
+  text-align:center;
+  background:#fff;
+  border-top:1px solid #eee;
+}
